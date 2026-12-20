@@ -1,0 +1,148 @@
+{
+    "meta": {
+        "appName": "Ẹbí Learn",
+        "topic": "How plants grow",
+        "learnLanguage": "English",
+        "homeLanguage": "Yorùbá"
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "title": {
+                "en": "Parts of a plant",
+                "yo": "Àwọn apá ohun ọ̀gbìn"
+            },
+            "image": "🌱",
+            "text": {
+                "en": "A plant has roots, a stem and leaves. Roots drink water from the soil. The stem carries the water up. Leaves catch sunlight.",
+                "yo": "Ohun ọ̀gbìn ní gbòǹgbò, igi àti ewé. Gbòǹgbò ń mu omi láti inú ilẹ̀. Igi ń gbé omi gòkè. Ewé ń gba ìmọ́lẹ̀ oòrùn."
+            },
+            "audio": {
+                "text": "c1-text",
+                "question": "c1-question",
+                "hint": "c1-hint"
+            },
+            "question": {
+                "en": "Which part drinks water from the soil?",
+                "yo": "Apá wo ni ó ń mu omi láti inú ilẹ̀?"
+            },
+            "options": [
+                {
+                    "id": "leaf",
+                    "icon": "🍃",
+                    "en": "Leaf",
+                    "yo": "Ewé"
+                },
+                {
+                    "id": "roots",
+                    "icon": "🌿",
+                    "en": "Roots",
+                    "yo": "Gbòǹgbò"
+                },
+                {
+                    "id": "flower",
+                    "icon": "🌸",
+                    "en": "Flower",
+                    "yo": "Òdòdó"
+                }
+            ],
+            "answer": "roots",
+            "hint": {
+                "en": "Think of a straw. The part under the ground works like a straw for the plant.",
+                "yo": "Ronú nípa páípù ìmumi. Apá tí ó wà lábẹ́ ilẹ̀ ń ṣiṣẹ́ bí páípù fún ohun ọ̀gbìn."
+            }
+        },
+        {
+            "id": "c2",
+            "title": {
+                "en": "What plants need",
+                "yo": "Ohun tí ọ̀gbìn nílò"
+            },
+            "image": "☀️",
+            "text": {
+                "en": "Plants need water, sunlight and air to grow. They also need good soil. Without water, a plant dries up.",
+                "yo": "Ohun ọ̀gbìn nílò omi, ìmọ́lẹ̀ oòrùn àti afẹ́fẹ́ kí ó lè dàgbà. Ó tún nílò ilẹ̀ tó dára. Bí kò bá sí omi, ohun ọ̀gbìn yóò gbẹ."
+            },
+            "audio": {
+                "text": "c2-text",
+                "question": "c2-question",
+                "hint": "c2-hint"
+            },
+            "question": {
+                "en": "A plant is in a dark cupboard for a week. What is missing?",
+                "yo": "A fi ohun ọ̀gbìn sínú kọ́bọ̀ọ̀dù òkùnkùn fún ọ̀sẹ̀ kan. Kí ni kò sí níbẹ̀?"
+            },
+            "options": [
+                {
+                    "id": "soil",
+                    "icon": "🟤",
+                    "en": "Soil",
+                    "yo": "Ilẹ̀"
+                },
+                {
+                    "id": "sunlight",
+                    "icon": "☀️",
+                    "en": "Sunlight",
+                    "yo": "Ìmọ́lẹ̀ oòrùn"
+                },
+                {
+                    "id": "roots",
+                    "icon": "🌿",
+                    "en": "Roots",
+                    "yo": "Gbòǹgbò"
+                }
+            ],
+            "answer": "sunlight",
+            "hint": {
+                "en": "Plants make their food using light. Where does light come from?",
+                "yo": "Ohun ọ̀gbìn ń fi ìmọ́lẹ̀ ṣe oúnjẹ rẹ̀. Níbo ni ìmọ́lẹ̀ ti ń wá?"
+            }
+        },
+        {
+            "id": "c3",
+            "title": {
+                "en": "Which part do we eat?",
+                "yo": "Apá wo ni a ń jẹ?"
+            },
+            "image": "🥬",
+            "text": {
+                "en": "We eat different parts of plants. Cassava is a root. Spinach is a leaf. Maize is a seed.",
+                "yo": "A ń jẹ onírúurú apá ohun ọ̀gbìn. Gbágùdá jẹ́ gbòǹgbò. Ẹ̀fọ́ jẹ́ ewé. Àgbàdo jẹ́ irúgbìn."
+            },
+            "audio": {
+                "text": "c3-text",
+                "question": "c3-question",
+                "hint": "c3-hint"
+            },
+            "question": {
+                "en": "Which part of the plant is spinach?",
+                "yo": "Apá wo ninu ohun ọ̀gbìn ni ẹ̀fọ́ jẹ́?"
+            },
+            "options": [
+                {
+                    "id": "root",
+                    "icon": "🥔",
+                    "en": "Root",
+                    "yo": "Gbòǹgbò"
+                },
+                {
+                    "id": "seed",
+                    "icon": "🌽",
+                    "en": "Seed",
+                    "yo": "Irúgbìn"
+                },
+                {
+                    "id": "leaf",
+                    "icon": "🥬",
+                    "en": "Leaf",
+                    "yo": "Ewé"
+                }
+            ],
+            "answer": "leaf",
+            "hint": {
+                "en": "Spinach is green and flat, and it grows up in the light. Which plant part looks like that?",
+                "yo": "Ẹ̀fọ́ jẹ́ ewéko aláwọ̀ ewé, ó fẹ̀, ó sì ń dàgbà lókè nínú ìmọ́lẹ̀. Apá ohun ọ̀gbìn wo ni ó rí bẹ́ẹ̀?"
+            }
+        }
+    ]
+}
