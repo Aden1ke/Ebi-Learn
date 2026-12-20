@@ -4,7 +4,7 @@
 
 Ẹbí Learn is an offline-first learning tool for pairs. One partner learns a short lesson in English and teaches it back in their home language. The other partner shows whether they understood. Built for **AccessED Hacks** (Devpost).
 
-- **Live demo:** [ADD YOUR VERCEL LINK]
+- **Live demo:** [(https://ebi-learn.vercel.app/)]
 - **Demo video:** [ADD LINK, optional]
 - **Devpost page:** [ADD LINK]
 
