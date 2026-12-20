@@ -22,7 +22,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,png,svg,mp3,m4a}'],
+        globPatterns: ['**/*.{js,css,html,png,svg,mp3,m4a,ogg,opus}'],
       },
     }),
   ],
